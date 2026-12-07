@@ -1,5 +1,5 @@
 {
-  "version": "1.4",
-  "dll_url": "https://github.com/N1mer-123/phantom-x8f2k19d/releases/download/v1.4/HantomExtreme-a8f3k29d1.dll",
-  "changelog": ["Fix crash", "Added miss logs","Fix bhop", "Fix Penetration", "Re-work Menu","Added Safe-mode"]
+  "version": "2.0",
+  "dll_url": "https://github.com/N1mer-123/phantom-x8f2k19d/releases/download/v2.0/HantomExtreme-a8f3k29d1.dll",
+  "changelog": ["Fix crash", "Fix ragebot ( test )", "Fix Penetration", "Re-work Menu"]
 }
